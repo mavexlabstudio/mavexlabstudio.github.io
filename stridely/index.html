@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stridely: private step counter for Android | Mavex Lab Studio</title>
+<meta name="description" content="Stridely counts your steps all day and gets you moving with walking reminders that ring like an alarm. Goals in steps, miles or km, spoken goal alerts, 7 widgets. No account; your steps stay on your phone.">
+<link rel="canonical" href="https://mavexlabstudio.github.io/stridely/">
+<meta name="theme-color" content="#0b7f62" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f0e" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/stridely/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/stridely/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mavex Lab Studio">
+<meta property="og:title" content="Stridely: private step counter for Android">
+<meta property="og:description" content="Count steps, see your distance and get alarm-style walking reminders. No account; your steps stay on your phone.">
+<meta property="og:url" content="https://mavexlabstudio.github.io/stridely/">
+<meta property="og:image" content="https://mavexlabstudio.github.io/assets/img/stridely/og-stridely.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Stridely feature graphic with the app icon and screens">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stridely: private step counter for Android">
+<meta name="twitter:description" content="Count steps, see your distance and get alarm-style walking reminders. No account; your steps stay on your phone.">
+<meta name="twitter:image" content="https://mavexlabstudio.github.io/assets/img/stridely/og-stridely.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Stridely: Step Counter",
+  "operatingSystem": "Android 8.0 or later",
+  "applicationCategory": "HealthApplication",
+  "description": "A private step counter with walking reminders that ring like an alarm.",
+  "image": "https://mavexlabstudio.github.io/assets/img/stridely/icon-512.png",
+  "url": "https://mavexlabstudio.github.io/stridely/",
+  "author": { "@type": "Organization", "name": "Mavex Lab Studio", "url": "https://mavexlabstudio.github.io/" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script>(function(d){d.classList.add('js');setTimeout(function(){if(!d.classList.contains('js-ready'))d.classList.remove('js')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav container" aria-label="Main">
+    <a class="brand" href="/" aria-label="Mavex Lab Studio, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16A884"/><stop offset="1" stop-color="#0A6A52"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#mg)"/><path d="M17.5 45V21l14.5 15 14.5-15v24" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="13" r="3.6" fill="#FFB547"/></svg>
+      <span>Mavex Lab Studio</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span></button>
+    <ul class="nav-links" id="site-menu">
+      <li><a href="/">Home</a></li>
+      <li><a href="/stridely/" aria-current="page">Stridely</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="blob blob--a"></div><div class="blob blob--b"></div><div class="blob blob--c"></div>
+    </div>
+    <div class="container hero-split">
+      <div class="stagger">
+        <img src="/assets/img/stridely/icon-192.png" width="88" height="88" alt="Stridely app icon: two footprints inside a green progress ring" class="app-icon">
+        <p class="eyebrow">Step counter for Android</p>
+        <h1 id="hero-title">Stridely gets you <span class="grad">moving.</span></h1>
+        <p class="lead">A private step counter with walking reminders that ring like an alarm. Set a goal in steps, miles or kilometres and watch the ring fill up.</p>
+        <div class="btn-row">
+          <!-- TODO: at launch, replace this badge with the official "Get it on Google Play" badge
+               (https://play.google.com/intl/en_us/badges/) linking to
+               https://play.google.com/store/apps/details?id=com.mavexlabstudio.stridely
+               and remove aria-disabled. -->
+          <span class="store-badge" role="img" aria-disabled="true" aria-label="Coming soon to Google Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#3ddbb0"/></svg>
+            <span><small>Coming soon to</small><strong>Google Play</strong></span>
+          </span>
+          <a class="btn" href="#features">
+            See what it does
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+        </div>
+        <ul class="hero-points" aria-label="Highlights">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No account</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Steps stay on your phone</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Free</li>
+        </ul>
+      </div>
+      <div class="phone-wrap" data-tilt>
+        <div class="phone-stack">
+          <div class="phone phone--back left" aria-hidden="true"><img src="/assets/img/stridely/screens/history.webp" width="540" height="1200" alt=""></div>
+          <div class="phone phone--back right" aria-hidden="true"><img src="/assets/img/stridely/screens/reminders.webp" width="540" height="1200" alt=""></div>
+          <div class="phone phone--float">
+            <img src="/assets/img/stridely/screens/today.webp" width="540" height="1200" fetchpriority="high" alt="Stridely's Today screen: 6,240 of 10,000 steps in a green progress ring, with distance, calories and a 2-day streak">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <p class="eyebrow">Features</p>
+        <h2 id="features-title">Everything you need to walk more</h2>
+        <p class="lead" style="margin-inline:auto">Stridely keeps counting in the background and gives you a friendly push at the right moment.</p>
+      </div>
+      <div class="grid grid--3" data-stagger>
+        <article class="card reveal">
+          <div class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3c1.8 0 3 1.8 3 4.5S10 13 8.5 13 6 11 6 8s.6-5 2-5z"/><path d="M6.5 15.5c0 2 1 3.5 2.3 3.5s1.7-1.3 1.7-2.6"/><path d="M16 7c1.4 0 2 2 2 5s-1 5-2.5 5S13 14.5 13 12s1.2-5 3-5z"/><path d="M14 19c0 1.3.6 2 1.6 2s1.9-1 1.9-2.5"/></svg></div>
+          <h3>Counts every step</h3>
+          <p>Uses your phone's low-power step sensor and keeps counting even when the app is closed.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6" fill="currentColor"/></svg></div>
+          <h3>Goals in steps, miles or km</h3>
+          <p>Pick the goal that suits you. Distance uses your height or your own stride length.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon-chip icon-chip--amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7"/><path d="M12 10v3l2 2M5 4L2.5 6.5M19 4l2.5 2.5"/></svg></div>
+          <h3>Reminders that ring</h3>
+          <p>Walking reminders work like an alarm clock, with Snooze and Dismiss, your chosen days and quiet hours.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l5 4V6L7 10z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg></div>
+          <h3>Spoken goal alerts</h3>
+          <p>Hear when you reach your goal, in a choice of six voices, with optional vibration and your own alert volume.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+          <h3>History and insights</h3>
+          <p>Week, month and year charts. Tap any day to see its steps, distance and calories.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></div>
+          <h3>Seven widgets</h3>
+          <p>Progress rings, stats, streaks and your next reminder, right on your home screen.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon-chip icon-chip--amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div>
+          <h3>Streaks and achievements</h3>
+          <p>Keep a streak going and unlock milestones as the steps add up.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.5-.7 1.5-1.5 0-1.2-1-1.5-1-2.5s.8-1.5 2-1.5H17a4 4 0 0 0 4-4c0-4.4-4-8.5-9-8.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></div>
+          <h3>Make it yours</h3>
+          <p>Five colour themes, light or dark mode, and wallpaper colours on Android 12 and newer.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></div>
+          <h3>Reports and backups</h3>
+          <p>Export a PDF report, a shareable image or a CSV backup, and connect Health Connect if you want to.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section class="section section--tint" id="screens" aria-labelledby="screens-title">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="screens-title">Designed to be clear at a glance</h2>
+      </div>
+    </div>
+    <!-- TODO: replace with fresh screenshots that show the miles/km goal and the spoken-alert settings
+         (540 x 1200 WebP in /assets/img/stridely/screens/). -->
+    <div class="showcase reveal" tabindex="0" role="region" aria-label="Stridely screenshots (scroll sideways for more)">
+      <figure>
+        <div class="phone"><img src="/assets/img/stridely/screens/today.webp" width="540" height="1200" loading="lazy" alt="Today screen with a progress ring, distance, calories, streak and a by-hour chart"></div>
+        <figcaption><strong>Today</strong><span>Your progress, distance, calories and streak.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/img/stridely/screens/history.webp" width="540" height="1200" loading="lazy" alt="History screen with a monthly bar chart of steps and a day summary"></div>
+        <figcaption><strong>History</strong><span>Week, month and year at a glance.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/img/stridely/screens/reminders.webp" width="540" height="1200" loading="lazy" alt="Reminders screen listing walking reminders at 9:00 AM, 12:00 PM and 6:00 PM with smart options"></div>
+        <figcaption><strong>Reminders</strong><span>Alarm-style nudges at the times you choose.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/img/stridely/screens/achievements.webp" width="540" height="1200" loading="lazy" alt="Achievements list in dark mode, with milestones such as First goal, 10K day and Full week"></div>
+        <figcaption><strong>Achievements</strong><span>Milestones to keep you going.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/img/stridely/screens/themes.webp" width="540" height="1200" loading="lazy" alt="Appearance settings in dark mode with five colour themes: Mint Breeze, Ocean Pulse, Sunset Run, Grape Night and Graphite"></div>
+        <figcaption><strong>Themes</strong><span>Five colour themes, light or dark.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/img/stridely/screens/widgets.webp" width="540" height="1200" loading="lazy" alt="Home-screen widgets in small, medium and large sizes showing 6,240 steps"></div>
+        <figcaption><strong>Widgets</strong><span>Your steps on your home screen.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/img/stridely/screens/report-image.webp" width="540" height="1200" loading="lazy" alt="A shareable monthly report image showing 257,078 steps in total and a steps-per-day chart"></div>
+        <figcaption><strong>Reports</strong><span>Share a summary or save a PDF.</span></figcaption>
+      </figure>
+    </div>
+    <p class="showcase-hint" aria-hidden="true">Scroll sideways for more →</p>
+  </section>
+
+  <!-- How it works -->
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Up and running in a minute</h2>
+      </div>
+      <ol class="steps" data-stagger>
+        <li class="reveal"><div class="card">
+          <h3>Install and allow step counting</h3>
+          <p>Grant the Physical activity permission so Stridely can read your phone's step sensor. A quick setup walks you through it.</p>
+        </div></li>
+        <li class="reveal"><div class="card">
+          <h3>Set your goal</h3>
+          <p>Choose steps, miles or kilometres. Add your height or stride for accurate distance, and set reminders for the times you want to walk.</p>
+        </div></li>
+        <li class="reveal"><div class="card">
+          <h3>Just walk</h3>
+          <p>Stridely counts in the background, rings your reminders and lets you know when you reach your goal.</p>
+        </div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Privacy band -->
+  <section class="section" aria-labelledby="privacy-title" style="padding-top:0">
+    <div class="container">
+      <div class="band reveal reveal--scale">
+        <p class="eyebrow" style="color:#ffeccc">Private by design</p>
+        <h2 id="privacy-title">Your steps stay on your phone</h2>
+        <p>Stridely has no internet permission, so it can't send your data anywhere. Everything it stores lives in the app's private storage on your device.</p>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No account or sign-in</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No internet access</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Health Connect only if you turn it on</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Uninstalling deletes everything</li>
+        </ul>
+        <p style="margin:28px 0 0"><a href="/stridely-privacy/">Read the full privacy policy →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--tint" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Questions, answered</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Is Stridely free?</summary>
+          <div class="answer"><p>Yes. Stridely is free to download.</p></div>
+        </details>
+        <details>
+          <summary>When can I get it?</summary>
+          <div class="answer"><p>Stridely is coming soon to Google Play. This page will link to it as soon as it's available.</p></div>
+        </details>
+        <details>
+          <summary>Which phones does it work on?</summary>
+          <div class="answer"><p>Android 8.0 or newer. Stridely uses your phone's built-in step sensor, which most Android phones have.</p></div>
+        </details>
+        <details>
+          <summary>Do I need an account or an internet connection?</summary>
+          <div class="answer"><p>No. There's no sign-in, and the app doesn't use the internet at all. Your step history stays on your phone.</p></div>
+        </details>
+        <details>
+          <summary>Will it drain my battery?</summary>
+          <div class="answer"><p>Stridely reads the step sensor in batches instead of keeping your phone awake, and it never uses GPS. Some phones limit background apps; the app includes a battery guide for popular brands.</p></div>
+        </details>
+        <details>
+          <summary>Why does it ask to use alarms and full-screen alerts?</summary>
+          <div class="answer"><p>So your walking reminders can ring at the exact time you set and show over the lock screen, like an alarm clock. You can turn these off and reminders will arrive as regular notifications instead.</p></div>
+        </details>
+        <details>
+          <summary>How accurate is it?</summary>
+          <div class="answer"><p>Steps come from your phone's sensor and distance and calories are estimates, so numbers can differ slightly from other devices. Stridely is for general fitness and isn't a medical device.</p></div>
+        </details>
+        <details>
+          <summary>Can I back up my data or use it with other apps?</summary>
+          <div class="answer"><p>Yes. Export a CSV backup and restore it later, or save a PDF or image report. If you connect Health Connect, Stridely shares your steps with the fitness apps you allow.</p></div>
+        </details>
+        <details>
+          <summary>Which languages does it support?</summary>
+          <div class="answer"><p>English, Spanish, French, German and Portuguese.</p></div>
+        </details>
+      </div>
+      <p class="muted reveal" style="text-align:center;margin-top:32px">Something else? Email <a href="mailto:mavexlabstudio@outlook.com">mavexlabstudio@outlook.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="url(#mg)"/><path d="M17.5 45V21l14.5 15 14.5-15v24" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="13" r="3.6" fill="#FFB547"/></svg>
+          <span>Mavex Lab Studio</span>
+        </a>
+        <p class="muted">Small, thoughtful apps for everyday life.</p>
+      </div>
+      <div>
+        <h2>Stridely</h2>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="/stridely-privacy/">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Studio</h2>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/#about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul><li><a href="mailto:mavexlabstudio@outlook.com">Email us</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Mavex Lab Studio</span>
+      <span>Google Play is a trademark of Google LLC.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
