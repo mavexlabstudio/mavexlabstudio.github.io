@@ -67,10 +67,24 @@ body {
   font: 17px/1.6 var(--font);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  animation: page-in .6s var(--ease) both;
+  animation: page-in .35s var(--ease) both;
 }
-body.is-leaving { opacity: 0; transform: translateY(-6px); transition: opacity .22s ease, transform .22s ease; }
-@keyframes page-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes page-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Page-to-page transitions ----------
+   Browsers with cross-document View Transitions (Chrome/Edge 126+, Safari 18.2+)
+   cross-fade between pages natively, and the header stays put instead of flashing.
+   Others get the short fade above plus a quick fade-out from site.js. */
+@view-transition { navigation: auto; }
+.site-header { view-transition-name: site-header; }
+::view-transition-group(site-header) { animation-duration: .4s; animation-timing-function: var(--ease); }
+::view-transition-old(root) { animation: vt-out .2s ease-in both; }
+::view-transition-new(root) { animation: vt-in .42s var(--ease) both; }
+@keyframes vt-out { to { opacity: 0; transform: translateY(-6px); } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
+/* When the browser animates the switch itself, skip the page's own entrance fade. */
+html.vt body { animation: none; }
+body.is-leaving { opacity: 0; transition: opacity .15s ease; }
 
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--primary); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
@@ -509,4 +523,5 @@ code { font-size: .88em; padding: .1em .35em; border-radius: 6px; background: va
   .blob, .band::after, .hero h1 .grad, .phone--float { animation: none !important; }
   .js .reveal { opacity: 1; transform: none; }
   .notfound .steps-trail svg { opacity: 1; animation: none !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }

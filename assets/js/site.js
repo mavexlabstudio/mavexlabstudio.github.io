@@ -83,9 +83,12 @@
     });
   }
 
-  /* ---- Smooth page-to-page transition (fade out before leaving) ---- */
+  /* ---- Smooth page-to-page transition ----
+     Browsers with cross-document View Transitions animate the switch themselves (see site.css),
+     so navigation is left alone there. Others get a quick fade-out before leaving. */
+  var nativeTransitions = 'CSSViewTransitionRule' in window;
   document.addEventListener('click', function (e) {
-    if (reduceMotion.matches || e.defaultPrevented || e.button !== 0) return;
+    if (nativeTransitions || reduceMotion.matches || e.defaultPrevented || e.button !== 0) return;
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     var link = e.target.closest('a[href]');
     if (!link || link.target === '_blank' || link.hasAttribute('download')) return;
@@ -95,7 +98,7 @@
     if (url.pathname === location.pathname && url.search === location.search) return; // same page / anchor
     e.preventDefault();
     document.body.classList.add('is-leaving');
-    setTimeout(function () { location.href = url.href; }, 200);
+    setTimeout(function () { location.href = url.href; }, 150);
   });
   // Coming back with the Back button restores the page from cache: undo the fade.
   window.addEventListener('pageshow', function (e) {
