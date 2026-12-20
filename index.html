@@ -3,207 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mavex Lab Studio: small, thoughtful apps for everyday life</title>
-<meta name="description" content="Mavex Lab Studio is an independent studio making small, privacy-first apps. Meet Stridely, a private step counter for Android with walking reminders that ring like an alarm.">
+<title>Mavex Lab Studio: Android apps that keep your data on your phone</title>
+<meta name="description" content="Mavex Lab Studio is an independent studio making Android apps. Its first app is Stridely, a step counter whose walking reminders ring like an alarm.">
 <link rel="canonical" href="https://mavexlabstudio.github.io/">
-<meta name="theme-color" content="#0b7f62" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0f0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0E3B2E">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mavex Lab Studio">
-<meta property="og:title" content="Mavex Lab Studio">
-<meta property="og:description" content="Small, thoughtful apps for everyday life. Meet Stridely, a private step counter for Android.">
+<meta property="og:title" content="Mavex Lab Studio: Android apps that keep your data on your phone">
+<meta property="og:description" content="Mavex Lab Studio is an independent studio making Android apps. Its first app is Stridely, a step counter whose walking reminders ring like an alarm.">
 <meta property="og:url" content="https://mavexlabstudio.github.io/">
 <meta property="og:image" content="https://mavexlabstudio.github.io/assets/img/og-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mavex Lab Studio logo with the tagline: Small, thoughtful apps for everyday life.">
+<meta property="og:image:alt" content="Mavex Lab Studio. Android apps that keep your data on your phone.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mavex Lab Studio">
-<meta name="twitter:description" content="Small, thoughtful apps for everyday life. Meet Stridely, a private step counter for Android.">
+<meta name="twitter:title" content="Mavex Lab Studio: Android apps that keep your data on your phone">
+<meta name="twitter:description" content="Mavex Lab Studio is an independent studio making Android apps. Its first app is Stridely, a step counter whose walking reminders ring like an alarm.">
 <meta name="twitter:image" content="https://mavexlabstudio.github.io/assets/img/og-home.png">
-<script>(function(d){d.classList.add('js');setTimeout(function(){if(!d.classList.contains('js-ready'))d.classList.remove('js')},2500);addEventListener('pagereveal',function(e){if(e.viewTransition)d.classList.add('vt')})})(document.documentElement)</script>
-<link rel="expect" href="#main" blocking="render">
-<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[download]"}}]},"eagerness":"moderate"}]}</script>
+<link rel="preload" href="/assets/fonts/archivo-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <script src="/assets/js/site.js" defer></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[download]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <nav class="nav container" aria-label="Main">
-    <a class="brand" href="/" aria-label="Mavex Lab Studio, home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16A884"/><stop offset="1" stop-color="#0A6A52"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#mg)"/><path d="M17.5 45V21l14.5 15 14.5-15v24" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="13" r="3.6" fill="#FFB547"/></svg>
-      <span>Mavex Lab Studio</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span></button>
-    <ul class="nav-links" id="site-menu">
-      <li><a href="/" aria-current="page">Home</a></li>
+<header class="site-header wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="/" aria-label="Mavex Lab Studio, home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#174C3C"/><path d="M17.5 45V21l14.5 15 14.5-15v24" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="13" r="3.6" fill="#C8F560"/></svg><span>Mavex Lab Studio</span></a>
+    <ul class="nav-links">
       <li><a href="/stridely/">Stridely</a></li>
-      <li><a href="/#about">About</a></li>
+      <li><a href="/stridely-privacy/">Privacy policy</a></li>
       <li><a href="/#contact">Contact</a></li>
     </ul>
   </nav>
 </header>
 
 <main id="main">
-
-  <!-- Hero -->
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-bg" aria-hidden="true">
-      <div class="hero-grid"></div>
-      <div class="blob blob--a"></div><div class="blob blob--b"></div><div class="blob blob--c"></div>
-    </div>
-    <div class="container stagger" style="text-align:center">
-      <p class="eyebrow">Independent app studio</p>
-      <h1 id="hero-title">Small, thoughtful apps<br>for <span class="grad">everyday life.</span></h1>
-      <p class="lead" style="margin-inline:auto">Mavex Lab Studio makes focused apps that do one job well, respect your privacy and stay out of your way.</p>
-      <div class="btn-row" style="justify-content:center">
-        <a class="btn btn--primary" href="/stridely/">
-          Meet Stridely
-          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn" href="#contact">Get in touch</a>
+  <section class="case hero wrap" aria-labelledby="hero-title">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1 id="hero-title">Android apps that do one job and keep your data on your phone.</h1>
+        <p class="lead">Mavex Lab Studio is an independent studio. Its first app is Stridely, a step counter whose walking reminders ring like an alarm.</p>
+        <div class="actions"><a class="btn" href="/stridely/">See Stridely</a></div>
+      </div>
+      <div class="hero-side side-readout">
+        <div class="readout">
+        <div class="readout-top"><span class="readout-label"><b>Stridely</b>, steps today</span></div>
+        <div class="wheels" aria-hidden="true"><span class="wheel wheel--lead"><span style="--d:0"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span><span class="wheel"><span style="--d:6"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span><span class="wheel"><span style="--d:2"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span><span class="wheel"><span style="--d:4"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span><span class="wheel"><span style="--d:0"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span></div>
+        <p class="visually-hidden">Example readout from Stridely: 6,240 of 10,000 steps today</p>
+        <div class="tape" aria-hidden="true"><b style="--fill:62.4%"></b></div>
+        <div class="readout-foot" aria-hidden="true"><span>Example</span><span>Goal 10,000</span></div>
+      </div>
       </div>
     </div>
   </section>
 
-  <!-- Featured app -->
-  <section class="section" id="apps" aria-labelledby="apps-title" style="padding-top:0">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Our apps</p>
-        <h2 id="apps-title">Featured project</h2>
+  <section class="section wrap" id="apps" aria-labelledby="apps-title">
+    <div class="plate">
+      <div class="plate-head">
+        <h2 id="apps-title">Apps</h2>
+        <p>One so far. The next one hasn't been announced.</p>
       </div>
-
-      <article class="feature-card reveal reveal--scale" aria-labelledby="stridely-card-title">
-        <div>
-          <div class="app-id">
-            <img src="/assets/img/stridely/icon-192.png" width="72" height="72" alt="Stridely app icon: two footprints inside a green progress ring">
-            <div>
-              <h3 id="stridely-card-title">Stridely</h3>
-              <p>Step counter · Android</p>
-            </div>
-          </div>
-          <p class="lead">A private step counter with walking reminders that ring like an alarm.</p>
-          <ul class="tag-list" aria-label="Highlights">
-            <li>Steps, miles or km goals</li>
-            <li>Alarm-style reminders</li>
-            <li>Spoken goal alerts</li>
-            <li>7 home-screen widgets</li>
-            <li>No account</li>
-          </ul>
-          <div class="btn-row">
-            <a class="btn btn--primary" href="/stridely/">
-              Explore Stridely
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn" href="/stridely-privacy/">Privacy policy</a>
-          </div>
-        </div>
-        <div class="phone-wrap" data-tilt>
-          <div class="phone phone--float">
-            <img src="/assets/img/stridely/screens/today.webp" width="540" height="1200" loading="lazy" alt="Stridely's Today screen: 6,240 of 10,000 steps in a green progress ring, with distance, calories and streak below">
-          </div>
-        </div>
-      </article>
-
-      <div class="grid grid--2" style="margin-top:24px">
-        <!-- TODO: replace this placeholder with your next project when it's ready (copy the feature card above). -->
-        <div class="card placeholder-card reveal">
-          <div>
-            <h3>More on the way</h3>
-            <p>New projects will appear here.</p>
-          </div>
-        </div>
-        <div class="card reveal" style="--i:1">
-          <div class="icon-chip icon-chip--amber" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H5.2L4 17.2z"/><path d="M8 9h8M8 12h5"/></svg>
-          </div>
-          <h3>Have an idea or feedback?</h3>
-          <p>Suggestions for Stridely or ideas for what to build next are always welcome. <a href="#contact">Get in touch</a>.</p>
-        </div>
+      <div class="plate-body">
+        <table class="index">
+          <thead><tr><th scope="col">App</th><th scope="col">What it does</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><div class="app"><img src="/assets/img/stridely/icon-192.png" width="56" height="56" alt=""><a href="/stridely/">Stridely</a></div></td>
+              <td>Counts your steps all day and rings walking reminders like an alarm. Android 8.0 or newer.
+                <div class="links"><a href="/stridely/">About the app</a><a href="/stridely-privacy/">Privacy policy</a></div></td>
+              <td>Coming soon to Google Play</td>
+            </tr>
+            <!-- TODO: add the next app as a row like the one above when it's announced. -->
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
 
-  <!-- About -->
-  <section class="section section--tint" id="about" aria-labelledby="about-title">
-    <div class="container about-grid">
-      <div class="reveal reveal--left">
-        <p class="eyebrow">About</p>
-        <h2 id="about-title">An independent studio with a simple approach</h2>
-        <p class="lead">Mavex Lab Studio builds small, polished apps for everyday routines. Each one is designed to be easy to understand, kind to your battery and honest about your data.</p>
-        <!-- TODO (optional): add a sentence about who's behind the studio, e.g. your name or how it started. -->
+  <section class="section section--alt wrap" id="about" aria-labelledby="about-title">
+    <div class="plate">
+      <div class="plate-head">
+        <h2 id="about-title">How the apps are made</h2>
+        <p>The same rules apply to every app the studio ships.</p>
+        <!-- TODO (optional): a sentence about who's behind the studio and how it started. -->
       </div>
-      <ul class="values" data-stagger>
-        <li class="reveal reveal--right">
-          <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-          <div><strong>Privacy first</strong><span>Your data belongs on your device. No accounts unless an app truly needs one.</span></div>
-        </li>
-        <li class="reveal reveal--right">
-          <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span>
-          <div><strong>Focused</strong><span>Each app does one job well, without clutter.</span></div>
-        </li>
-        <li class="reveal reveal--right">
-          <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 3.5 5.5 3.5 8a3.5 3.5 0 0 1-7 0C8.5 8.5 9.5 6 12 3z"/><path d="M5 21h14"/></svg></span>
-          <div><strong>Light and polished</strong><span>Fast, battery-friendly and carefully designed, in light and dark.</span></div>
-        </li>
-      </ul>
+      <div class="plate-body">
+        <ul class="spec">
+          <li><span class="k">Your data</span><span class="v">Stays on your phone. Stridely has no account and no internet permission, so it can't send anything anywhere.</span><span class="n">On device</span></li>
+          <li><span class="k">One job</span><span class="v">Each app does one thing. Stridely counts steps and gets you walking.</span><span class="n" aria-hidden="true"></span></li>
+          <li><span class="k">Battery</span><span class="v">Stridely reads the step sensor in batches instead of keeping the phone awake, and never uses GPS.</span><span class="n">No GPS</span></li>
+          <li><span class="k">Languages</span><span class="v">English, Spanish, French, German and Portuguese.</span><span class="n">5<small>languages</small></span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <!-- Contact -->
-  <section class="section" id="contact" aria-labelledby="contact-title">
-    <div class="container">
-      <div class="card contact-card reveal reveal--scale">
-        <p class="eyebrow" style="justify-content:center">Contact</p>
-        <h2 id="contact-title">Say hello</h2>
-        <p class="lead" style="margin-inline:auto">Questions, feedback or support for any Mavex Lab Studio app: email is the best way to reach us.</p>
-        <a class="email-link" href="mailto:mavexlabstudio@outlook.com">mavexlabstudio@outlook.com</a>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="mailto:mavexlabstudio@outlook.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-            Send an email
-          </a>
-        </div>
-        <!-- TODO (optional): social links, e.g.
-        <div class="btn-row"><a class="btn" href="https://x.com/YOUR_HANDLE">X</a> <a class="btn" href="https://instagram.com/YOUR_HANDLE">Instagram</a></div> -->
+  <section class="section wrap" id="contact" aria-labelledby="contact-title">
+    <div class="plate">
+      <div class="plate-head">
+        <h2 id="contact-title">Contact</h2>
+        <p>Questions, feedback, or support for any app. Email is the way to reach the studio.</p>
+      </div>
+      <div class="plate-body">
+        <a class="email-big" href="mailto:mavexlabstudio@outlook.com">mavexlabstudio@outlook.com</a>
       </div>
     </div>
   </section>
 </main>
-
-<footer class="site-footer">
-  <div class="container">
+<footer class="site-footer wrap">
+  <div>
     <div class="footer-grid">
       <div>
-        <a class="brand" href="/">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="url(#mg)"/><path d="M17.5 45V21l14.5 15 14.5-15v24" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="13" r="3.6" fill="#FFB547"/></svg>
-          <span>Mavex Lab Studio</span>
-        </a>
-        <p class="muted">Small, thoughtful apps for everyday life.</p>
+        <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#174C3C"/><path d="M17.5 45V21l14.5 15 14.5-15v24" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="13" r="3.6" fill="#C8F560"/></svg><span>Mavex Lab Studio</span></a>
+        <p>An independent studio making Android apps that keep your data on your phone.</p>
       </div>
       <div>
-        <h2>Apps</h2>
-        <ul><li><a href="/stridely/">Stridely</a></li></ul>
-      </div>
-      <div>
-        <h2>Legal</h2>
-        <ul><li><a href="/stridely-privacy/">Stridely privacy policy</a></li></ul>
+        <h2>Stridely</h2>
+        <ul>
+          <li><a href="/stridely/">About the app</a></li>
+          <li><a href="/stridely/#faq">Questions</a></li>
+          <li><a href="/stridely-privacy/">Privacy policy</a></li>
+        </ul>
       </div>
       <div>
         <h2>Contact</h2>
-        <ul><li><a href="mailto:mavexlabstudio@outlook.com">Email us</a></li></ul>
+        <ul>
+          <li><a href="mailto:mavexlabstudio@outlook.com">mavexlabstudio@outlook.com</a></li>
+          <li class="muted-on-case">Support, feedback and privacy questions</li>
+        </ul>
+        <!-- TODO (optional): social links, e.g. <li><a href="https://x.com/YOUR_HANDLE">X</a></li> -->
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span data-year>2026</span> Mavex Lab Studio</span>
-      <span>Made with care.</span>
-    </div>
+    <p class="footer-bottom">&copy; <span data-year>2026</span> Mavex Lab Studio. Stridely needs Android 8.0 or newer.</p>
   </div>
 </footer>
 </body>
