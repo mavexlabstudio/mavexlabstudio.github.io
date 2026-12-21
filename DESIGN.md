@@ -5,7 +5,7 @@ Read this before changing the site. New pages and sections should look as if the
 ## Subject, audience, action
 
 - **Subject:** Mavex Lab Studio, an independent studio. Its one app so far is Stridely, a step counter for Android.
-  Stridely's reminders ring like an alarm, and the app has no internet permission.
+  Stridely's reminders ring like an alarm, and the developer never receives anyone's steps.
 - **Audience:** Android users who want to walk more. Google Play reviewers checking the privacy policy.
 - **Primary action:** the home page sends visitors to Stridely. The Stridely page will get them to Google Play once it
   is live; until then, the Play badge is marked "coming soon" and the secondary action is email.
@@ -64,7 +64,7 @@ Buttons: on light grounds, `--case` with white text; on the case, white with `--
 | Reminders | A timetable of three example reminders, then the settings as a short plate, next to the real Alerts screenshot |
 | Screens | Full-bleed horizontal strip of real screenshots with captions |
 | Setup | Numbered sequence of three dependent steps |
-| Privacy | One fact set large on the case: "Stridely has no internet permission." Four facts below, then the policy link |
+| Privacy | One fact set large on the case: "We never see your steps." Four facts below, then the policy link |
 | FAQ | Plain `<details>` list on ruled lines |
 | Home | Case hero with headline and the Stridely readout; the app index as a table row; principles as a plate; contact as the email set large |
 | Privacy policy | Plate layout: on wide screens a sticky contents list left of the plate line, with the policy text at reading measure to its right |
